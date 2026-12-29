@@ -207,11 +207,13 @@ public final class MainActivity extends Activity {
         TextView targetTitle = textView(label, 19, COLOR_TEXT, Typeface.BOLD);
         textColumn.addView(targetTitle, matchWidthWrap(0));
 
-        TextView packageText = textView(TARGET_PACKAGE, 12, COLOR_SECONDARY, Typeface.MONOSPACE);
+        TextView packageText = textView(TARGET_PACKAGE, 12, COLOR_SECONDARY, Typeface.NORMAL);
+        packageText.setTypeface(Typeface.MONOSPACE);
         packageText.setPadding(0, dp(4), 0, 0);
         textColumn.addView(packageText, matchWidthWrap(0));
 
-        TextView activityText = textView(TARGET_ACTIVITY, 12, COLOR_MUTED, Typeface.MONOSPACE);
+        TextView activityText = textView(TARGET_ACTIVITY, 12, COLOR_MUTED, Typeface.NORMAL);
+        activityText.setTypeface(Typeface.MONOSPACE);
         activityText.setPadding(0, dp(2), 0, 0);
         textColumn.addView(activityText, matchWidthWrap(0));
 
